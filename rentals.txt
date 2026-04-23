@@ -1,0 +1,10 @@
+1#john@email.com#John Davis#101#2026-04-01#2026-04-03#Returned
+2#amy@email.com#Amy Smith#102#2026-04-02##Rented
+3#mike@email.com#Mike Brown#103#2026-04-03#2026-04-06#Returned
+4#lisa@email.com#Lisa White#104#2026-04-04##Rented
+5#chris@email.com#Chris Green#105#2026-04-05#2026-04-07#Returned
+6#emma@email.com#Emma Wilson#106#2026-04-06##Rented
+7#noah@email.com#Noah Taylor#107#2026-04-07#2026-04-09#Returned
+8#ava@email.com#Ava Moore#108#2026-04-08##Rented
+9#liam@email.com#Liam Hall#109#2026-04-09#2026-04-10#Returned
+10#olivia@email.com#Olivia Allen#110#2026-04-10##Rented

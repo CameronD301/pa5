@@ -19,20 +19,66 @@ class App:
         self.rentals = self.rental_handler.get_all_rentals()
         self.kiosks = self.kiosk_handler.get_all_kiosks()
 
-        self.manager.add_movie()
-        self.customer.rent_movie()
+    def app_menu(self):
+        while True:
+            choice = Menu.menu_main()
+            if choice == "1":
+                self.manager_section()
 
-    choice = Menu.menu_main()
-    if choice == "1":
-        self.manager_section()
-    elif choice == "2":
-        self.customer_section()
-    elif choice == "3":
-        print("Goodbye")
+            elif choice == "2":
+                self.customer_section()
+            elif choice == "3":
+                print("Goodbye")
+    def manager_work(self):
+        while True:
+            choice = Menu.manager_menu()
+            if choice == "1":
+                self.add_movie()
+            elif choice == "2":
+                self.remove_movie()
+            elif choice == "3":
+                self.edit_movie()
+            elif choice == "4":
+                self.return_movie()
+            elif choice == "5":
+                self.manage_kiosk()
+            elif choice == "6":
+                self.report_section()
+            elif choice == "7":
+                self.manage_customers()
+            elif choice == "8":
+                break
+    def customer_work(self):
+        while True:
+            choice = Menu.customer_menu()
+            if choice == "1":
+                self.browse_movies()
+            elif choice == "2":
+                self.search_movies()
+            elif choice == "3":
+                self.rent_movie()
+            elif choice == "4":
+                self.return_movie()
+            elif choice == "5":
+                self.view_rental_history()
+            elif choice == "6":
+                break
+    def report_work(self):
+        while True:
+            choice = Menu.report_menu()
 
-    choice = Menu.manager_menu()
-    choice = Menu.customer_menu()
-    choice = Menu.report_menu()
+            if choice == "1":
+                RentalReport.daily_report(self.rentals)
+
+            elif choice == "2":
+                RentalReport.overdue(self.rentals)
+
+            elif choice == "3":
+                MovieReport.revenue_by_movie(self.movies, self.rentals)
+
+            elif choice == "4":
+                break
+
     def add_movie(self):
         
         movie = Movie(

@@ -7,10 +7,10 @@ class Movie:
         self._rental_price = float(rental)
         self._availability_status = status == "True"
         self._kiosk_location = location
-        self._total_copies = int(copies) # seperate into two functions??
+        self._total_copies = int(copies) 
         self._copies_available = available
     
-###Checkkkkkk do you need
+
     def get_movie_id(self):
         return self._movie_id
     def set_movie_id(self,movie_id):
@@ -45,7 +45,7 @@ class Movie:
         self._copies_available = available
 
     def to_file(self):## cob= availabel
-        return f"{self._movie_id}#{self._movie_title}#{self._movie_genre}#{self._rental_price}#{self._availability_status}#{self._kiosk_location}#{self._total_copies}"
+        return f"{self._movie_id}#{self._movie_title}#{self._movie_genre}#{self._rental_price}#{self._availability_status}#{self._kiosk_location}#{self._total_copies}#{self._copies_available}"
     def __str__(self):
-        return f"{self._movie_id}\t{self._movie_title}\t{self._movie_genre}\t{self._rental_price}\t{self._availability_status}\t{self._kiosk_location}\t{self._total_copies}"
+        return f"{self._movie_id}\t{self._movie_title}\t{self._movie_genre}\t{self._rental_price}\t{self._availability_status}\t{self._kiosk_location}\t{self._total_copies}\t{self._copies_available}"
     

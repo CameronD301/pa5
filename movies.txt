@@ -1,0 +1,10 @@
+101#Avatar#Action#3.99#True#Tuscaloosa#10#8
+102#Titanic#Drama#2.99#True#Tuscaloosa#8#5
+103#Avengers#Action#4.50#True#Birmingham#12#9
+104#Frozen#Animation#2.50#True#Birmingham#7#4
+105#Joker#Drama#3.50#True#Mobile#6#3
+106#Batman#Action#4.00#True#Mobile#9#6
+107#Inception#Sci-Fi#3.75#True#Montgomery#8#5
+108#Coco#Animation#2.75#True#Montgomery#5#2
+109#Gladiator#Action#3.25#True#Tuscaloosa#7#4
+110#Shrek#Comedy#2.00#True#Birmingham#6#3

@@ -1,0 +1,10 @@
+1#Tuscaloosa#True#5#2026-03-20
+2#Tuscaloosa#True#4#2026-03-25
+3#Birmingham#True#6#2026-03-18
+4#Birmingham#False#3#2026-03-10
+5#Mobile#True#5#2026-03-22
+6#Mobile#True#4#2026-03-28
+7#Montgomery#True#3#2026-03-15
+8#Montgomery#False#2#2026-03-05
+9#Tuscaloosa#True#6#2026-03-30
+10#Birmingham#True#5#2026-03-27
